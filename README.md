@@ -1,2 +1,2 @@
 # Snake Game
-the classic snake game using pure python
+The classic snake game using pure python.
